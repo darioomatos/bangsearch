@@ -2,6 +2,10 @@
 
 Um menu rápido de linha de comando (TUI-lite) para pesquisar na web usando os **bangs** do DuckDuckGo via [`ddgr`](https://github.com/jarun/ddgr) — sem precisar decorar `!yt`, `!github`, `!cve` etc. toda vez.
 
+
+![Screenshot do bangsearch em uso](./screenshot.png)
+
+
 Escolhe o destino numa lista (com fuzzy finder se tiver `fzf` instalado), digita o termo, e pronto: a busca abre direto no terminal.
 
 ```
